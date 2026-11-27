@@ -11,6 +11,7 @@ You are picking up a running content operation for **Kelroy James**, a supply ch
 5. **LinkedIn:** native posts only (never LinkedIn Articles). Personal opening lines are welcome when Kelroy approves them. **No disclaimer and no "uses AI" line in LinkedIn posts.**
 6. **Approval.** Do not publish, delete or schedule anything without Kelroy's explicit go-ahead for that item.
 7. **Free tools only.** Do not buy plans or upgrades.
+8. **No affiliate content on these channels.** Amazon affiliate / deals posts belong on Kelroy's **Digital Deals** channel only. Never schedule them on the Metricool brand "Kelroy James Supply Chain & Cyber" (Facebook page and Kelroy James YouTube), on any Chain of Custody channel, on LinkedIn or on Beehiiv.
 
 ## 2. The publishing model: one case, every format
 
